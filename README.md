@@ -1,4 +1,4 @@
-<a href="https://youtu.be/fTJfBQRtEC4">🎥影片</a> ｜<a href="https://youtu.be/fTJfBQRtEC4">⏯️簡報影片
+<a href="https://youtu.be/fTJfBQRtEC4">🎥影片</a> ｜<a href="https://youtu.be/tur9EP_Ugv0">⏯️簡報影片
 
 # 資料庫LLM知識資產化藍圖
 
