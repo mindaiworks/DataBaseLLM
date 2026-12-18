@@ -1,3 +1,5 @@
+<a href="https://youtu.be/fTJfBQRtEC4">🎥影片</a> ｜<a href="https://youtu.be/fTJfBQRtEC4">⏯️簡報影片
+
 # 資料庫LLM知識資產化藍圖
 
 *基於使用者驗證函式庫之智慧問答*
